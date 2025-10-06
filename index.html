@@ -1,0 +1,40 @@
+<html>
+
+<head>
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <div class="scoreboard">
+        <!-- HOME TEAM -->
+        <div class="scoreboard__team scoreboard__team--home">
+            <h3 class="scoreboard__team-name">HOME</h3>
+            <div class="scoreboard__score" id="home-score">0</div>
+            <div class="scoreboard__controls">
+                <button class="scoreboard__button" data-team="home" data-points="1">+1</button>
+                <button class="scoreboard__button" data-team="home" data-points="2">+2</button>
+                <button class="scoreboard__button" data-team="home" data-points="3">+3</button>
+            </div>
+        </div>
+
+        <!-- GUEST TEAM -->
+        <div class="scoreboard__team scoreboard__team--guest">
+            <h3 class="scoreboard__team-name">GUEST</h3>
+            <div class="scoreboard__score" id="guest-score">0</div>
+            <div class="scoreboard__controls">
+                <button class="scoreboard__button" data-team="guest" data-points="1">+1</button>
+                <button class="scoreboard__button" data-team="guest" data-points="2">+2</button>
+                <button class="scoreboard__button" data-team="guest" data-points="3">+3</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="new-game">
+        <button class="new-game__button">New Game</button>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+
+</html>

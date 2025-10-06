@@ -1,0 +1,121 @@
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f1faee;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  height: 100vh;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.scoreboard {
+  display: flex;
+  max-width: 600px;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(29, 53, 87, 0.1);
+  overflow: hidden;
+  gap: 60px;
+}
+
+.scoreboard__team {
+  flex: 1;
+  padding: 30px 25px;
+  box-sizing: border-box;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 25px;
+}
+
+.scoreboard__team--home {
+  background-color: #a8dadc;
+  color: #1d3557;
+}
+
+.scoreboard__team--guest {
+  background-color: #457b9d;
+  color: #f1faee;
+  border-left: 3px solid #f1faee;
+}
+
+.scoreboard__team-name {
+  font-size: 1.8rem;
+  font-weight: 600;
+  letter-spacing: 1.2px;
+  margin: 0;
+  user-select: none;
+}
+
+.scoreboard__score {
+  font-size: 4rem;
+  font-weight: 700;
+  user-select: none;
+}
+
+.scoreboard__controls {
+  display: flex;
+  gap: 15px;
+}
+
+.scoreboard__button {
+  background: #f1faee;
+  border: none;
+  padding: 12px 20px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #1d3557;
+  border-radius: 10px;
+  cursor: pointer;
+  box-shadow: 0 3px 8px rgba(29, 53, 87, 0.2);
+  transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease;
+  user-select: none;
+  min-width: 55px;
+}
+
+.scoreboard__team--guest .scoreboard__button {
+  color: #457b9d;
+  box-shadow: 0 3px 8px rgba(69, 123, 157, 0.3);
+  background-color: #f1faee;
+}
+
+.scoreboard__button:hover {
+  background-color: #1d3557;
+  color: #f1faee;
+  transform: scale(1.1);
+}
+
+.scoreboard__team--guest .scoreboard__button:hover {
+  background-color: #a8dadc;
+  color: #f1faee;
+  transform: scale(1.1);
+}
+
+.new-game {
+  margin-top: 40px;
+  text-align: center;
+}
+
+.new-game__button {
+  padding: 12px 30px;
+  font-size: 1.2rem;
+  font-weight: 700;
+  background-color: #1d3557;
+  color: #f1faee;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  box-shadow: 0 5px 12px rgba(29, 53, 87, 0.4);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.new-game__button:hover {
+  background-color: #457b9d;
+  transform: scale(1.05);
+}
